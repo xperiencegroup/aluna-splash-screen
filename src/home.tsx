@@ -22,7 +22,7 @@ const pages = [
     bgColor: "bg-encuentro",
     reservado: true,
     logo: alunaResidencialLogo,
-    logoAlt: "Logo Aluna Residencial",
+    logoAlt: "Aluna Residencial",
     href: "/alunaresidencial/",
     tracking: TRACK.ALUNA_RESIDENCIAL,
   },
@@ -31,7 +31,7 @@ const pages = [
     bgColor: "bg-impulso",
     reservado: false,
     logo: senderosLogo,
-    logoAlt: "Logo Senderos de Aluna",
+    logoAlt: "Senderos de Aluna",
     href: "/senderosdealuna/",
     tracking: TRACK.SENDEROS_DE_ALUNA,
   },
@@ -67,7 +67,7 @@ export default function Home() {
       {/* Fondo */}
       <img
         src={backgroundImage}
-        alt="Imagen de Aluna"
+        alt="Familia en casa Aluna, Grupo MR2"
         className="absolute inset-0 z-0 h-full w-full object-cover scale-105 object-[10%_50%] origin-right"
       />
 
@@ -119,7 +119,7 @@ export default function Home() {
       <div className="absolute z-5 bottom-[7%] md:bottom-[12%] right-[4%] w-[100px] h-[50px] mobile-short:w-[80px] mobile-short:h-[40px] md:w-[160px] md:h-[80px]">
         <img
           src={mr2}
-          alt="Desarrollado por MR2"
+          alt="Grupo MR2"
           className="absolute inset-0 w-full h-full object-contain drop-shadow-[0_2px_6px_rgb(0_0_0/.7)]"
         />
       </div>
@@ -130,7 +130,7 @@ export default function Home() {
         <div className="flex flex-col gap-[36px] mobile-short:gap-[24px]">
           <img
             src={logo}
-            alt="Logo de Aluna"
+            alt="Aluna"
             className="w-full max-w-[363px] mobile-short:max-w-[240px]"
           />
 
